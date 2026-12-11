@@ -1,92 +1,15 @@
-# Ali Mohamed - Data Science Portfolio
+# Ali Mohamed Ahmed
 
-A professional portfolio website showcasing data science, machine learning, and analytics projects.
+[Visit my portfolio](https://alymohamed0.github.io/my-portfolio-/) · [Selected projects](https://alymohamed0.github.io/my-portfolio-/#portfolio) · [Contact](https://alymohamed0.github.io/my-portfolio-/#contact)
 
-## 🚀 Features
+I’m a data analyst and junior data scientist based in Cairo. My work spans Power BI reporting, computer vision and machine learning.
 
-- **Modern Design**: Clean, professional interface with data science theme
-- **Responsive Layout**: Optimized for all devices and screen sizes
-- **Interactive Elements**: Smooth animations and hover effects
-- **Project Showcase**: Detailed project descriptions with technology tags
-- **Professional Branding**: Data science-focused content and styling
+## Egypt demographic insights
 
-## 🛠️ Technologies Used
+Compare population shares by residence, age and gender, then open the corresponding report view. The gallery includes eight screenshots with zoom, swipe and arrow-key navigation. The charts use rounded figures from the published report. The underlying workbooks and Power BI model stay private.
 
-- **Frontend**: HTML5, CSS3, JavaScript
-- **Styling**: Custom CSS with modern design principles
-- **Animations**: WOW.js, Animate.css
-- **Icons**: Font Awesome
-- **Charts**: Custom SVG data visualizations
+## Local preview
 
-## 📊 Portfolio Sections
+Open `index.html` or run `python -m http.server 8000` from the repository root and visit [localhost](http://localhost:8000). No build step is required.
 
-1. **Hero Section**: Professional introduction with data science focus
-2. **About**: Skills, experience, and tools overview
-3. **Services**: Data science and analytics services offered
-4. **Experience**: Professional background and education
-5. **Portfolio**: Project showcase with detailed descriptions
-6. **Contact**: Professional contact information
-
-## 🎯 Key Projects
-
-- **Egypt Demographic Insights Dashboard**: Power BI dashboard with comprehensive demographic analysis
-- **Customer Segmentation Model**: Machine learning model for customer analysis (Coming Soon)
-- **Sales Analytics Dashboard**: Performance tracking and forecasting (Coming Soon)
-- **Predictive Analytics System**: AI-powered analytics solution (Coming Soon)
-
-## 🛠️ Skills & Tools
-
-### Programming Languages
-- Python (ML/DL)
-- R
-- SQL
-
-### Data Visualization
-- Power BI
-- Tableau
-- Matplotlib
-- Seaborn
-
-### Machine Learning
-- Scikit-learn
-- TensorFlow
-- Pandas
-- NumPy
-
-### Other Tools
-- Jupyter Notebooks
-- Git
-- Docker
-
-## 📱 Responsive Design
-
-The portfolio is fully responsive and optimized for:
-- Desktop computers
-- Tablets
-- Mobile devices
-
-## 🎨 Design Features
-
-- Dark theme with purple accent colors
-- Smooth scroll animations
-- Interactive project carousel
-- Professional typography
-- Modern gradient effects
-
-## 📧 Contact Information
-
-- **Email**: alymohamedahmed1234@gmail.com
-- **Phone**: +0106 197 7260
-- **Location**: Cairo, Egypt
-
-## 🔗 Social Links
-
-- LinkedIn
-- GitHub
-- Kaggle
-- DataCamp
-- HackerRank
-
----
-
-*Designed and developed for data science professionals*
+The site uses plain HTML, CSS and JavaScript. Manrope is bundled under the [SIL Open Font License](assets/OFL.txt).
