@@ -10,7 +10,7 @@ Compare population shares by residence, age and gender, then open the correspond
 
 ## AI Wellness Guardian
 
-[Try the DEPI exercise counter](https://alymohamed0.github.io/my-portfolio-/#depi). Play or scrub two sample movements to see how knee and elbow angles trigger a repetition. The browser computes angles and counts from precomputed YOLO pose landmarks. No camera or account is needed.
+[Open AI Wellness Guardian on Streamlit](https://depi-project-evxljr6suqta5fz9bcjmhn.streamlit.app/). Our DEPI team combined exercise tracking, mood analysis, nutrition and sleep in one application. My contributions included emotion recognition and pose tracking.
 
 ## Local preview
 

@@ -8,12 +8,11 @@
 <meta name="theme-color" content="#0c0b12">
 <link rel="canonical" href="https://alymohamed0.github.io/my-portfolio-/">
 <meta property="og:title" content="Ali Mohamed Ahmed — Data Analyst &amp; Junior Data Scientist">
-<meta property="og:description" content="Explore Egypt’s population in Power BI and try a YOLO exercise counter built for AI Wellness Guardian.">
+<meta property="og:description" content="Explore Egypt’s population in Power BI and open AI Wellness Guardian, our DEPI team project.">
 <meta property="og:image" content="https://alymohamed0.github.io/my-portfolio-/img/about.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23141020'/%3E%3Cpath d='M10 35V24M23 35V16M36 35V8' stroke='%23b49aff' stroke-width='7'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/style.css?v=20261211b">
-<script defer src="js/main.js?v=20261211b"></script>
-<script defer src="js/coach.js?v=1"></script>
+<link rel="stylesheet" href="css/style.css?v=20261211c">
+<script defer src="js/main.js?v=20261211c"></script>
 </head>
 <body>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -60,7 +59,7 @@
 </div></div>
 <section class="wrap block" id="portfolio">
 <p class="eyebrow">Portfolio</p><h2>Selected projects<span>.</span></h2>
-<div class="project-links"><a href="#egypt">Egypt demographics ↘</a><a href="#depi">Try the DEPI demo ↘</a></div>
+<div class="project-links"><a href="#egypt">Egypt demographics ↘</a><a href="#depi">AI Wellness Guardian ↘</a></div>
 <article class="feature reveal" id="egypt">
 <div class="explorer">
 <div class="explore-title"><span>Egypt <i>/</i> Population</span><span class="micro">CAPMAS</span></div>
@@ -77,23 +76,23 @@
 </article>
 <article class="feature reveal" id="depi">
 <div class="feature-copy">
-<p class="micro">02 &nbsp; / &nbsp; Computer vision · DEPI</p>
+<p class="micro">02 &nbsp; / &nbsp; Machine learning · DEPI</p>
 <h3>AI Wellness Guardian</h3>
-<p>How can an app tell when a rep is complete? On our DEPI team, I worked on tracking exercise movements and recognizing emotions in text. Try the rep counter with a squat or a push-up.</p>
-<div class="tags"><span>Python</span><span>YOLO Pose</span><span>Streamlit</span><span>NLP</span></div>
-<details><summary>How the counter works</summary><p>YOLO estimated joint positions in two sample workouts. This demo measures the angle on each side of the body and averages the two. A squat counts when the knees bend below 110° and return above 150°. For a push-up, the elbow thresholds are 85° and 165°.</p></details>
-<small>The browser uses precomputed joint positions. No camera, sign-in or video upload required.</small>
+<p>Our DEPI team built one app for exercise, mood, sleep and nutrition. I worked on recognizing emotions in journal entries and tracking joint movements to count exercise repetitions.</p>
+<div class="tags"><span>Python</span><span>Streamlit</span><span>YOLO Pose</span><span>NLP</span></div>
+<a class="btn primary" id="open-depi" href="https://depi-project-evxljr6suqta5fz9bcjmhn.streamlit.app/" target="_blank" rel="noopener noreferrer">Open app <svg aria-hidden="true"><use href="#out"/></svg></a>
+<small>Opens on Streamlit in a new tab. If the app is asleep, select the wake-up button.</small>
 </div>
-<div class="explorer coach" role="group" aria-label="Exercise counter demo">
-<div class="explore-title"><span>Rep counter</span><span class="micro">Pose replay</span></div>
-<div class="segments" role="group" aria-label="Exercise"><button aria-pressed="true" data-move="squat">Squats</button><button aria-pressed="false" data-move="push">Push-ups</button></div>
-<div class="stage">
-<svg id="body-map" viewBox="0 0 208 202" aria-hidden="true"></svg>
-<div class="metrics"><span>Reps</span><strong id="reps">0</strong><span id="joint">Knee angle</span><b id="degrees"></b><span id="phase"></span></div>
-</div>
-<div class="playback"><button class="btn primary" id="play">Play demo</button><input type="range" id="scrub" min="0" value="0" aria-label="Workout position"><button id="reset" aria-label="Restart exercise" title="Restart exercise">↺</button></div>
-<p class="hint">Drag the slider to inspect each frame.</p>
-</div></article>
+<div class="wellness-art" aria-hidden="true">
+<svg viewBox="0 0 480 300" fill="none">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" stroke="#8ae9df" opacity=".13"/></pattern>
+<linearGradient id="pulse"><stop stop-color="#56e7ca" stop-opacity="0"/><stop offset=".28" stop-color="#56e7ca"/><stop offset=".72" stop-color="#ad99ff"/><stop offset="1" stop-color="#ad99ff" stop-opacity="0"/></linearGradient></defs>
+<rect width="480" height="300" fill="url(#grid)"/>
+<g stroke="#88ffdf" stroke-opacity=".17"><circle cx="240" cy="150" r="123"/><circle cx="240" cy="150" r="100" stroke-dasharray="3 6"/></g>
+<path d="M240 225C203 200 146 156 146 111C146 62 206 46 240 87C274 46 334 62 334 111C334 156 277 200 240 225Z" fill="#0f262e" stroke="#82e4de" stroke-width="2"/>
+<path d="M0 149H155L176 130L193 149H213L234 101L251 187L269 137L282 149H480" stroke="url(#pulse)" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="282" cy="149" r="6" fill="#e8e3ff"/><circle cx="282" cy="149" r="12" stroke="#c8b5ff"/>
+</svg></div></article>
 </section>
 <section class="band" id="experience"><div class="wrap block split"><div><p class="eyebrow">Career</p><h2>Experience<span>.</span></h2></div><div class="timeline">
 <article class="reveal"><time>Aug 2026</time><h3>Data Analytics Intern</h3><b>GB Corp · Cairo</b><p>I built custom Power BI visuals with Deneb and Vega-Lite for production reports. I also worked with PBIP files so the team could review report and model changes in Git.</p></article>
