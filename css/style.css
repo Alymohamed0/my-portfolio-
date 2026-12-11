@@ -202,3 +202,14 @@ dialog{padding:12px;border-radius:14px}.dialog-head h3{font-size:18px}.dialog-he
 .wellness-art path[stroke="url(#pulse)"]{filter:drop-shadow(0 0 6px #72ffe89c)}
 @media(max-width:820px){#depi{grid-template-columns:1fr;gap:24px}.wellness-art{grid-row:1}.project-links{gap:4px 16px}.project-links a{font-size:13px}}
 @media(max-width:480px){.project-links a{font-size:12px}.project-links{gap:3px 12px}}
+
+#taxi{margin-top:24px;scroll-margin-top:16px;background:radial-gradient(ellipse at top left,#3a2b21,transparent 65%),var(--panel)}
+.reliability{border-color:#fac67947}
+.reliability p{font-size:13px;color:var(--muted);margin:8px 0 24px}
+.reliability p:last-child{margin:24px 0 0;border-top:1px solid var(--line);padding-top:16px}
+.band-row{display:grid;grid-template-columns:104px 1fr 60px;gap:10px;align-items:center;margin-top:20px;font-size:14px;font-variant-numeric:tabular-nums}
+.band-row b{text-align:right}
+.band-row i{height:10px;background:linear-gradient(90deg,#ffcb7d var(--pct),#302d40 var(--pct));border-radius:4px}
+.taxi-actions{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+@media(max-width:1024px){.band-row{grid-template-columns:91px 1fr 54px;font-size:12px;gap:6px}}
+@media(max-width:680px){.taxi-actions{justify-content:center}.reliability p{font-size:12px}.band-row{font-size:12px;grid-template-columns:86px 1fr 49px}}

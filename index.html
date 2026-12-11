@@ -8,10 +8,10 @@
 <meta name="theme-color" content="#0c0b12">
 <link rel="canonical" href="https://alymohamed0.github.io/my-portfolio-/">
 <meta property="og:title" content="Ali Mohamed Ahmed — Data Analyst &amp; Junior Data Scientist">
-<meta property="og:description" content="Explore Egypt’s population in Power BI and open AI Wellness Guardian, our DEPI team project.">
+<meta property="og:description" content="Explore Egypt’s population in Power BI, estimate a New York taxi ride and try AI Wellness Guardian.">
 <meta property="og:image" content="https://alymohamed0.github.io/my-portfolio-/img/about.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23141020'/%3E%3Cpath d='M10 35V24M23 35V16M36 35V8' stroke='%23b49aff' stroke-width='7'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/style.css?v=20261211c">
+<link rel="stylesheet" href="css/style.css?v=20261211d">
 <script defer src="js/main.js?v=20261211c"></script>
 </head>
 <body>
@@ -59,7 +59,7 @@
 </div></div>
 <section class="wrap block" id="portfolio">
 <p class="eyebrow">Portfolio</p><h2>Selected projects<span>.</span></h2>
-<div class="project-links"><a href="#egypt">Egypt demographics ↘</a><a href="#depi">AI Wellness Guardian ↘</a></div>
+<div class="project-links"><a href="#egypt">Egypt demographics ↘</a><a href="#depi">AI Wellness Guardian ↘</a><a href="#taxi">NYC taxi trips ↘</a></div>
 <article class="feature reveal" id="egypt">
 <div class="explorer">
 <div class="explore-title"><span>Egypt <i>/</i> Population</span><span class="micro">CAPMAS</span></div>
@@ -93,6 +93,25 @@
 <path d="M0 149H155L176 130L193 149H213L234 101L251 187L269 137L282 149H480" stroke="url(#pulse)" stroke-width="5" stroke-linejoin="round"/>
 <circle cx="282" cy="149" r="6" fill="#e8e3ff"/><circle cx="282" cy="149" r="12" stroke="#c8b5ff"/>
 </svg></div></article>
+<article class="feature reveal" id="taxi">
+<div class="explorer reliability">
+<div class="explore-title">Estimates within 5 minutes</div>
+<p>June 2016 · 234,136 trips</p>
+<div class="band-row"><span>Under 2 km</span><i style="--pct:89.66%"></i><b>89.66%</b></div>
+<div class="band-row"><span>2 to &lt;5 km</span><i style="--pct:81.93%"></i><b>81.93%</b></div>
+<div class="band-row"><span>5 to &lt;10 km</span><i style="--pct:67.48%"></i><b>67.48%</b></div>
+<div class="band-row"><span>10 km or more</span><i style="--pct:49.85%"></i><b>49.85%</b></div>
+<p>Distance is measured in a straight line between pickup and destination.</p>
+</div>
+<div class="feature-copy">
+<p class="micro">03 &nbsp; / &nbsp; Predictive analytics</p>
+<h3>NYC Taxi Trip Duration</h3>
+<p>When can a rider trust an ETA? I trained a model on 1.2 million trips and tested it on the following month. It cut mean absolute error by 14.7% against a distance and time baseline, but missed the five-minute window on half of longer rides.</p>
+<div class="tags"><span>Python</span><span>pandas</span><span>scikit-learn</span></div>
+<div class="taxi-actions"><a class="btn primary" id="open-taxi" href="https://alymohamed0.github.io/nyc-taxi-duration/" target="_blank" rel="noopener noreferrer">Try the estimator <svg aria-hidden="true"><use href="#out"/></svg></a>
+<a class="text-link" href="https://github.com/Alymohamed0/nyc-taxi-duration">Code &amp; results ↗</a></div>
+<small>Choose a route and compare pickup times using 2016 data.</small>
+</div></article>
 </section>
 <section class="band" id="experience"><div class="wrap block split"><div><p class="eyebrow">Career</p><h2>Experience<span>.</span></h2></div><div class="timeline">
 <article class="reveal"><time>Aug 2026</time><h3>Data Analytics Intern</h3><b>GB Corp · Cairo</b><p>I built custom Power BI visuals with Deneb and Vega-Lite for production reports. I also worked with PBIP files so the team could review report and model changes in Git.</p></article>
