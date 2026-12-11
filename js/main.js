@@ -50,20 +50,13 @@ if ('IntersectionObserver' in window) {
   },{threshold:0.05});
   $$('.reveal').forEach(el => observer.observe(el));
 }
-for (let i=0;i<17;i++) {
-  const path = document.createElementNS('http://www.w3.org/2000/svg','path');
-  path.setAttribute('d',`M -10 ${64+i*5} C 98 ${-82+i*10} 170 ${214-i*2} 265 ${84-i*3} S 420 ${34+i*10} 525 ${101-i*2}`);
-  path.setAttribute('opacity',.3+i*.038);
-  $('#waves').append(path);
-}
-
 // Only the rounded totals already visible in the public report images are used.
 const breakdowns = {
   residence: {page:2,values:[['Rural',57.10],['Urban',42.90]],note:'Rural residents outnumber urban residents by about 15 million people.'},
   age: {page:5,values:[['0–14',31.73],['15–64',62.59],['65+',5.68]],note:'Nearly two thirds of the population are between 15 and 64 years old.'},
   gender: {page:6,values:[['Male',51.40],['Female',48.60]],note:'The report counts 54.44 million males and 51.47 million females.'}
 };
-const segments = $$('.segments button');
+const segments = $$('.segments button[data-key]');
 const circles = $$('.ring circle');
 let selected = 'residence';
 function draw(key) {
